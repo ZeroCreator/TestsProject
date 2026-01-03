@@ -1,0 +1,119 @@
+# 🚀 Установка
+
+В этом разделе описаны шаги по установке **HomeoRemedyTest** на локальной машине.
+
+___
+## Предварительные требования
+
+- Python 3.8 или выше
+- pip (менеджер пакетов Python)
+- Git (для клонирования репозитория)
+- Веб-браузер (Chrome, Firefox, Safari, Edge)
+- Аккаунт Яндекс.Диск (для облачной синхронизации)
+
+---
+## Шаги установки
+
+### 1. Клонирование репозитория
+
+```bash
+# Клонируйте репозиторий
+git clone https://github.com/zerocreator/HomeoRemedyTest.git
+cd HomeoRemedyTest
+```
+
+### 2. Создание виртуального окружения
+
+```bash
+# Для Windows
+python -m venv venv
+venv\Scripts\activate
+
+# Для Linux/Mac
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 3. Установка зависимостей
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Настройка переменных окружения
+
+Создайте файл `.env` в корне проекта и добавьте настройки:
+
+```env
+# Безопасность
+SECRET_KEY=ваш_секретный_ключ_из_32_символов
+
+# Режим хранения: local, yandex, hybrid
+STORAGE_MODE=hybrid
+
+# Токен Яндекс.Диска (получить: https://yandex.ru/dev/disk/poligon/)
+YANDEX_DISK_TOKEN=ваш_oauth_токен_яндекс_диска
+
+# Путь к файлу на Яндекс.Диске
+YANDEX_DISK_PATH=HomeoRemedyTest/app/data/test_cards.json
+
+# Путь к локальному файлу
+LOCAL_DATA_PATH=app/data/test_cards.json
+
+# Настройки приложения
+CARDS_PER_PAGE=20
+SEARCH_DELAY=500
+```
+
+### 5. Проверка установки
+
+Запустите тестовый скрипт для проверки:
+
+```bash
+python full_test.py
+```
+
+Если все тесты пройдены, установка завершена успешно!
+
+- [запуск приложения](first-run.md)
+
+---
+## 🐛 Возможные проблемы
+
+#### Ошибка при установке зависимостей
+
+Если возникают ошибки при установке зависимостей:
+
+```bash
+# Обновите pip
+pip install --upgrade pip
+
+# Попробуйте установить зависимости по отдельности
+pip install flask
+pip install python-dotenv
+pip install requests
+pip install Werkzeug
+pip install openpyxl
+```
+
+#### Ошибки с правами доступа
+
+=== "Linux/Mac"
+
+```bash
+# Дайте права на выполнение скриптов
+chmod +x venv/bin/activate
+```
+
+=== "Windows"
+
+```powershell
+# Если скрипты заблокированы, выполните:
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
+___
+## Следующий шаг
+
+После успешной установки перейдите к [настройке приложения](configuration.md).
+___

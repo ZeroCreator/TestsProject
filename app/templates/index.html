@@ -1,0 +1,175 @@
+{% extends "base.html" %}
+
+{% block title %}Главная - Тесты по гомеопатии{% endblock %}
+
+{% block content %}
+<div class="content-header">
+    <h1>Вопросы для тестирования</h1>
+    <p class="subtitle">Проверьте свои знания по гомеопатии</p>
+
+    {% if current_theme or current_difficulty or current_version or search_query %}
+    <div class="active-filters">
+        <strong>Активные фильтры:</strong>
+        <div class="filters-container">
+            {% if current_theme %}
+            <span class="filter-badge">
+                <i class="fas fa-tag"></i> {{ current_theme }}
+                <span class="theme-count-badge">{{ theme_counts.get(current_theme, 0) }}</span>
+            </span>
+            {% endif %}
+
+            {% if current_difficulty %}
+            <span class="filter-badge">
+                <i class="fas fa-signal"></i>
+                {% if current_difficulty == 'easy' %}Легкие
+                {% elif current_difficulty == 'medium' %}Средние
+                {% elif current_difficulty == 'hard' %}Сложные
+                {% endif %}
+                <span class="theme-count-badge">{{ difficulty_counts.get(current_difficulty, 0) }}</span>
+            </span>
+            {% endif %}
+
+            {% if current_version %}
+            <span class="filter-badge">
+                <i class="fas fa-code-branch"></i> Версия {{ current_version }}
+                <span class="theme-count-badge">{{ version_counts.get(current_version, 0) }}</span>
+            </span>
+            {% endif %}
+
+            {% if search_query %}
+            <span class="filter-badge">
+                <i class="fas fa-search"></i> "{{ search_query }}"
+            </span>
+            {% endif %}
+        </div>
+
+        <a href="?view=grid&show_hidden={{ show_hidden|lower }}"
+           class="clear-filters">
+            <i class="fas fa-times"></i> Сбросить фильтры
+        </a>
+    </div>
+    {% endif %}
+</div>
+
+{% if cards %}
+<div class="cards-grid">
+    {% for card in cards %}
+    <div class="test-card {% if card.hidden %}card-hidden{% endif %}" data-id="{{ card.id }}">
+        {% if card.hidden %}
+        <div class="card-hidden-badge">
+            <i class="fas fa-eye-slash"></i> Скрыта
+        </div>
+        {% endif %}
+
+        <div class="card-header">
+            <div class="card-meta">
+                <div class="card-themes">
+                    {% set themes_list = card.theme.split(',') %}
+                    {% for theme in themes_list %}
+                    <span class="theme-tag">{{ theme.strip() }}</span>
+                    {% endfor %}
+                </div>
+
+                <span class="card-number">-{{ card.id }}-</span>
+
+                <span class="card-difficulty {{ card.difficulty }}">
+                    {% if card.difficulty == 'easy' %}
+                    <i class="fas fa-leaf"></i> Легкий
+                    {% elif card.difficulty == 'hard' %}
+                    <i class="fas fa-fire"></i> Сложный
+                    {% else %}
+                    <i class="fas fa-balance-scale"></i> Средний
+                    {% endif %}
+                </span>
+            </div>
+
+            {% if card.version %}
+            <div class="card-version">
+                <i class="fas fa-code-branch"></i> Версия: {{ card.version }}
+            </div>
+            {% endif %}
+
+            <h3 class="card-question">
+                <i class="fas fa-question-circle"></i> {{ card.question }}
+            </h3>
+        </div>
+
+        <div class="card-body">
+            <div class="answer-section">
+                <button class="toggle-answer" onclick="toggleAnswer(this)">
+                    <i class="fas fa-eye"></i> Показать ответ
+                </button>
+                <div class="answer-content" style="display: none;">
+                    <div class="answer-text">
+                        <strong><i class="fas fa-check-circle"></i> Ответ:</strong>
+                        <p>{{ card.answer }}</p>
+                    </div>
+
+                    {% if card.explanation %}
+                    <div class="explanation">
+                        <strong><i class="fas fa-lightbulb"></i> Объяснение:</strong>
+                        <p>{{ card.explanation }}</p>
+                    </div>
+                    {% endif %}
+
+                    <div class="card-actions">
+                        <form action="{{ url_for('toggle_hidden', card_id=card.id) }}" method="POST"
+                              onsubmit="return confirm('{{ 'Показать' if card.hidden else 'Скрыть' }} эту карточку?');"
+                              style="display: inline;">
+                            <button type="submit" class="action-btn {% if card.hidden %}unhide-btn{% else %}hide-btn{% endif %}">
+                                {% if card.hidden %}
+                                <i class="fas fa-eye"></i> Показать
+                                {% else %}
+                                <i class="fas fa-eye-slash"></i> Скрыть
+                                {% endif %}
+                            </button>
+                        </form>
+
+                        <a href="{{ url_for('edit_card', card_id=card.id) }}" class="action-btn edit-btn">
+                            <i class="fas fa-edit"></i> Редактировать
+                        </a>
+                        <form action="{{ url_for('delete_card', card_id=card.id) }}" method="POST"
+                              onsubmit="return confirm('Вы уверены, что хотите удалить этот вопрос?');"
+                              style="display: inline;">
+                            <button type="submit" class="action-btn delete-btn">
+                                <i class="fas fa-trash"></i> Удалить
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="empty-state">
+    <div class="empty-icon">
+        <i class="fas fa-inbox"></i>
+    </div>
+    <h3>Нет вопросов</h3>
+    <p>{% if current_theme or search_query or show_hidden %}
+        Попробуйте изменить параметры фильтрации
+        {% else %}
+        Добавьте первый вопрос, нажав на кнопку "+" в правом верхнем углу
+        {% endif %}
+    </p>
+</div>
+{% endif %}
+
+<script>
+function toggleAnswer(button) {
+    const answerElement = button.nextElementSibling;
+
+    if (answerElement.style.display === 'none') {
+        answerElement.style.display = 'block';
+        button.innerHTML = '<i class="fas fa-eye-slash"></i> Скрыть ответ';
+        button.classList.add('active');
+    } else {
+        answerElement.style.display = 'none';
+        button.innerHTML = '<i class="fas fa-eye"></i> Показать ответ';
+        button.classList.remove('active');
+    }
+}
+</script>
+{% endblock %}
