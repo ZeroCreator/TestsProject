@@ -6,6 +6,9 @@ from typing import List, Dict, Optional, Tuple
 import os
 from dataclasses import dataclass
 
+# Import project branding from config
+from config import PROJECT_NAME
+
 
 @dataclass
 class BackupInfo:
@@ -108,7 +111,7 @@ class BackupManager:
                 "_backup_info": {
                     "created_at": datetime.now().isoformat(),
                     "description": description,
-                    "created_by": "HomeoRemedyTest",
+                    "created_by": PROJECT_NAME,
                     "backup_target": backup_target
                 }
             }

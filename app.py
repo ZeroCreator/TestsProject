@@ -9,7 +9,7 @@ import json
 
 
 # Импортируем всё из config
-from config import Config, BASE_DIR, IS_VERCEL
+from config import Config, BASE_DIR, IS_VERCEL, PROJECT_NAME, PROJECT_NAME_DISPLAY, PROJECT_DESCRIPTION
 
 # Используем JSON_FILE из Config
 JSON_FILE = Config.JSON_FILE
@@ -23,6 +23,9 @@ app = Flask(__name__,
 app.config['SECRET_KEY'] = Config.SECRET_KEY
 app.config['JSON_FILE'] = JSON_FILE
 app.config['UPLOAD_FOLDER'] = Config.UPLOAD_DIR
+app.config['PROJECT_NAME'] = PROJECT_NAME
+app.config['PROJECT_NAME_DISPLAY'] = PROJECT_NAME_DISPLAY
+app.config['PROJECT_DESCRIPTION'] = PROJECT_DESCRIPTION
 
 
 # Импорты остальных модулей
@@ -238,7 +241,12 @@ def get_template_variables(cards_data, **overrides):
         'per_page': 20,
         'total_pages': 0,
         'start_idx': 0,
-        'end_idx': 0
+        'end_idx': 0,
+        # Project branding
+        'project_name': PROJECT_NAME,
+        'project_name_display': PROJECT_NAME_DISPLAY,
+        'project_description': PROJECT_DESCRIPTION,
+        'backup_count': 0
     }
     base_vars.update(overrides)
     return base_vars

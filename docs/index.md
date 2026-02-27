@@ -1,79 +1,79 @@
-# Добро пожаловать в HomeoRemedyTest
+# Welcome to {{PROJECT_NAME}}
 
-**HomeoRemedyTest** - это простое и удобное приложение для создания, изучения и тестирования карточек по гомеопатии. Оно поможет вам эффективно готовиться к экзаменам, проверять свои знания и систематизировать учебные материалы.
+**{{PROJECT_NAME}}** is a simple and convenient application for creating, studying, and testing flashcards. It will help you effectively prepare for exams, test your knowledge, and systematize learning materials.
 
-## 🎯 Кому подойдет это приложение?
+## 🎯 Who is this application for?
 
-- **Студентам-гомеопатам** - для подготовки к экзаменам и закрепления материала
-- **Преподавателям** - для создания тестовых заданий и проверки знаний студентов
-- **Практикующим врачам** - для быстрого освежения знаний и подготовки к аттестациям
-- **Всем, кто изучает гомеопатию** - для систематического обучения и самопроверки
+- **Students** - for exam preparation and mastering material
+- **Teachers** - for creating test assignments and assessing students
+- **Professionals** - for quick knowledge refreshment and certification prep
+- **Anyone learning {{PROJECT_SUBJECT}}** - for systematic learning and self-assessment
 
-## ✨ Основные возможности
+## ✨ Key Features
 
-### 📝 Создание карточек
-Легко добавляйте вопросы с ответами, объяснениями и тематической разметкой.
+### 📝 Card Creation
+Easily add questions with answers, explanations, and thematic tags.
 
-### 🔍 Умные фильтры
-Фильтруйте карточки по:
-- Темам (Растения, Животные, Минералы и др.)
-- Уровню сложности (легкий, средний, сложный)
-- Версиям тестов
-- Поиску по тексту
+### 🔍 Smart Filters
+Filter cards by:
+- Themes (customize for your subject)
+- Difficulty level (easy, medium, hard)
+- Test versions
+- Text search
 
-### 📱 Два режима просмотра
-- **Режим сетки** - просмотр всех карточек в виде удобной сетки
-- **Режим стопки** - интерактивный режим для обучения с возможностью перетаскивания карточек
+### 📱 Two View Modes
+- **Grid Mode** - view all cards in a convenient grid layout
+- **Stack Mode** - interactive learning mode with card navigation
 
-### 📤 Импорт/экспорт
-- Экспортируйте карточки в Excel для печати или обмена
-- Импортируйте вопросы из Excel файлов
-- Синхронизируйте данные между устройствами через Яндекс.Диск
+### 📤 Import/Export
+- Export cards to Excel for printing or sharing
+- Import questions from Excel files
+- Sync data between devices via Yandex.Disk
 
-### 🔄 Продвинутая система хранения
-- **Гибридное хранение** - локально и в облаке (Яндекс.Диск)
-- **Контролируемая синхронизация** - вы решаете, когда отправлять данные в облако
-- **Автоматическое резервное копирование** - защита от потери данных
-- **Восстановление из любой точки** - работа с бэкапами
+### 🔄 Advanced Storage System
+- **Hybrid Storage** - locally and in the cloud (Yandex.Disk)
+- **Controlled Synchronization** - you decide when to send data to the cloud
+- **Automatic Backup** - data loss protection
+- **Restore from Any Point** - work with backups
 
-## 🚀 Начать работу
+## 🚀 Getting Started
 
-Выберите подходящий вам способ:
+Choose your preferred method:
 
-### Для быстрого старта
-1. Перейдите на [веб-версию приложения](https://homeoremedytest.vercel.app)
-2. Начните добавлять карточки прямо сейчас
+### For Quick Start
+1. Visit the [online version]({{PROJECT_DEMO_URL}})
+2. Start adding cards right away
 
-### Для локальной установки
-Если вы хотите использовать приложение локально:
-1. Следуйте инструкции в разделе [Установка](getting-started/installation.md)
-2. Запустите приложение на своем компьютере
+### For Local Installation
+If you want to use the application locally:
+1. Follow the instructions in [Installation](getting-started/installation.md)
+2. Run the application on your computer
 
-## 📚 Структура документации
+## 📚 Documentation Structure
 
-- **Начало работы** - установка и первые шаги
-- **Использование** - подробное описание всех возможностей
-- **Советы** - рекомендации по эффективному обучению
-- **Справочник** - технические детали и ответы на вопросы
-  - [Формат данных](reference/data-format.md)
-  - [Частые вопросы](reference/faq.md)
-  - [Хранение и бэкапы](reference/storage-backup.md)
-  - [Синхронизация данных](reference/sync.md)
+- **Getting Started** - installation and first steps
+- **Usage** - detailed description of all features
+- **Tips** - recommendations for effective learning
+- **Reference** - technical details and Q&A
+  - [Data Format](reference/data-format.md)
+  - [Frequently Asked Questions](reference/faq.md)
+  - [Storage and Backups](reference/storage-backup.md)
+  - [Data Synchronization](reference/sync.md)
 
-## 💡 Советы для новичков
+## 💡 Tips for Beginners
 
-1. **Начните с малого** - добавьте 10-15 карточек по одной теме
-2. **Используйте теги** - правильно размечайте темы для удобной фильтрации
-3. **Регулярно повторяйте** - используйте режим стопки для ежедневного повторения
-4. **Экспортируйте для печати** - распечатайте карточки для занятий без компьютера
-5. **Настройте синхронизацию** - защитите свои данные и получите доступ с любых устройств
+1. **Start Small** - add 10-15 cards on one topic
+2. **Use Tags** - properly label themes for easy filtering
+3. **Review Regularly** - use stack mode for daily repetition
+4. **Export for Printing** - print cards for offline study
+5. **Set Up Sync** - protect your data and access from any device
 
-## 🆘 Нужна помощь?
+## 🆘 Need Help?
 
-- **Вопросы по использованию** - изучите разделы документации
-- **Технические проблемы** - проверьте [Частые вопросы](reference/faq.md)
-- **Предложения по улучшению** - напишите на shkola.olga@gmail.com
+- **Usage Questions** - explore the documentation sections
+- **Technical Issues** - check [FAQ](reference/faq.md)
+- **Suggestions** - write to {{PROJECT_EMAIL}}
 
 ---
 
-*"Знание - это сокровище, которое всегда при тебе." - Китайская пословица*
+*"Knowledge is a treasure that you always carry with you." - Chinese Proverb*

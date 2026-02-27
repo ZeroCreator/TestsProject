@@ -1,20 +1,19 @@
-ПРОПРИЕТАРНАЯ ЛИЦЕНЗИЯ
-Версия 1.0, 2026
+PROPRIETARY LICENSE
+Version 1.0, 2026
 
-Copyright (c) 2026 HomeoremedyTest. Все права защищены.
+Copyright (c) 2026 {{PROJECT_COPYRIGHT}}. All rights reserved.
 
-1. НАСТОЯЩЕЕ ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ ПРЕДОСТАВЛЯЕТСЯ ИСКЛЮЧИТЕЛЬНО ДЛЯ ОЗНАКОМЛЕНИЯ.
+1. THIS SOFTWARE IS PROVIDED FOR FAMILIARIZATION ONLY.
 
-2. БЕЗ ПРЕДВАРИТЕЛЬНОГО ПИСЬМЕННОГО РАЗРЕШЕНИЯ АВТОРА ЗАПРЕЩАЕТСЯ:
-   - Использовать программное обеспечение в коммерческих целях
-   - Копировать, модифицировать, распространять
-   - Создавать производные работы
-   - Использовать в качестве части другого продукта
-   - Размещать на сторонних ресурсах
+2. WITHOUT PRIOR WRITTEN PERMISSION OF THE AUTHOR, IT IS PROHIBITED TO:
+   - Use the software for commercial purposes
+   - Copy, modify, distribute
+   - Create derivative works
+   - Use as part of another product
+   - Host on third-party resources
 
-3. Нарушение условий лицензии влечет гражданскую и уголовную ответственность
-   в соответствии с законодательством.
+3. Violation of license terms entails civil and criminal liability
+   in accordance with the legislation.
 
-4. Для получения коммерческой лицензии или разрешения на использование
-   свяжитесь с автором:
-   email: shkola.olga@gmail.com
+4. For a commercial license or permission to use,
+   contact the author at: {{PROJECT_EMAIL}}

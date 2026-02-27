@@ -1,11 +1,11 @@
 {% extends "base.html" %}
 
-{% block title %}Главная - Тесты по гомеопатии{% endblock %}
+{% block title %}Главная - {{ project_name_display }}{% endblock %}
 
 {% block content %}
 <div class="content-header">
     <h1>Вопросы для тестирования</h1>
-    <p class="subtitle">Проверьте свои знания по гомеопатии</p>
+    <p class="subtitle">{{ project_description }}</p>
 
     {% if current_theme or current_difficulty or current_version or search_query %}
     <div class="active-filters">

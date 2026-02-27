@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Тесты по гомеопатии{% endblock %}</title>
+    <title>{% block title %}{{ project_name_display }} - Тестирование знаний{% endblock %}</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/stack_style.css') }}">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -16,8 +16,8 @@
             <div class="header-container">
                 <div class="logo">
                     <a href="{{ url_for('index') }}">
-                        <i class="fas fa-pills"></i>
-                        <span>HomeoRemedyTest</span>
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>{{ project_name_display }}</span>
                     </a>
                 </div>
 
@@ -329,8 +329,8 @@
             <div class="footer-container">
                 <div class="footer-content">
                     <div class="footer-section">
-                        <h4>HomeoRemedyTest</h4>
-                        <p>Платформа для тестирования знаний по гомеопатии</p>
+                        <h4>{{ project_name_display }}</h4>
+                        <p>{{ project_description }}</p>
                     </div>
                     <div class="footer-section">
                         <h4></h4>
@@ -340,11 +340,11 @@
                     </div>
                     <div class="footer-section">
                         <h4>Контакты</h4>
-                        <p>По вопросам и предложениям: shkola.olga@gmail.com</p>
+                        <p>По вопросам и предложениям: {{ config.get('PROJECT_EMAIL', 'support @yourdomain.com') }}</p>
                     </div>
                 </div>
                 <div class="footer-bottom">
-                    <p>&copy; {{ current_year }} HomeoRemedyTest. Все права защищены.</p>
+                    <p>&copy; {{ current_year }} {{ project_name_display }}. Все права защищены.</p>
                 </div>
             </div>
         </footer>

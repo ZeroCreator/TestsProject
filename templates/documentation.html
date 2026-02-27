@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}Инструкция - HomeoRemedyTest{% endblock %}
+{% block title %}Инструкция - {{ project_name_display }}{% endblock %}
 
 {% block sidebar %}{% endblock %}
 
@@ -83,11 +83,11 @@
     <main class="docs-content">
         <div class="docs-header">
             <h1><i class="fas fa-book"></i> Инструкция по использованию</h1>
-            <p class="docs-subtitle">Полное руководство по работе с HomeoRemedyTest</p>
+            <p class="docs-subtitle">Полное руководство по работе с {{ project_name_display }}</p>
         </div>
 
         <div class="docs-section" id="welcome">
-            <h2><i class="fas fa-home"></i> Добро пожаловать в HomeoRemedyTest</h2>
+            <h2><i class="fas fa-home"></i> Добро пожаловать в {{ project_name_display }}</h2>
             <div class="section-content">
                 {{ welcome_content|safe }}
             </div>

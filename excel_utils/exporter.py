@@ -391,26 +391,26 @@ def create_test_data():
         "cards": [
             {
                 "id": 1,
-                "question": "Что такое гомеопатия?",
-                "answer": "Метод лечения, основанный на принципе 'подобное лечится подобным'.",
-                "explanation": "Создана Самуэлем Ганеманом в конце 18 века.",
-                "theme": "Основы",
-                "version": "Тест 1",
+                "question": "What is the main concept?",
+                "answer": "The fundamental principle of the subject.",
+                "explanation": "This is a basic concept that forms the foundation.",
+                "theme": "Basics",
+                "version": "Test 1",
                 "difficulty": "easy",
                 "hidden": False
             },
             {
                 "id": 2,
-                "question": "Основные принципы гомеопатии_x000D_Второй принцип",
-                "answer": "1. Принцип подобия_x000D_2. Принцип минимальной дозы",
-                "explanation": "Эти принципы отличают гомеопатию от аллопатии.",
-                "theme": "Принципы",
-                "version": "Тест 2",
+                "question": "Key principles_x000D_Second principle",
+                "answer": "1. First principle_x000D_2. Second principle",
+                "explanation": "These principles are fundamental to understanding the topic.",
+                "theme": "Principles",
+                "version": "Test 2",
                 "difficulty": "medium",
-                "hidden": True  # Скрытая карточка
+                "hidden": True  # Hidden card
             }
         ],
-        "themes": ["Основы", "Принципы"],
+        "themes": ["Basics", "Principles"],
         "next_id": 3
     }
 

@@ -1,29 +1,29 @@
-site_name: HomeoRemedyTest
-site_description: Простое приложение для тестирования знаний по гомеопатии
-site_url: https://zerocreator.github.io/HomeoRemedyTest/
-repo_url: https://github.com/zerocreator/HomeoRemedyTest
-repo_name: zerocreator/HomeoRemedyTest
+site_name: {{PROJECT_NAME}}
+site_description: {{PROJECT_DESCRIPTION}}
+site_url: {{PROJECT_DOCS_URL}}
+repo_url: {{PROJECT_REPO_URL}}
+repo_name: {{PROJECT_NAME_LOWER}}
 
 nav:
-  - Главная: index.md
-  - Начало работы:
-    - Установка: getting-started/installation.md
-    - Первые шаги: getting-started/first-steps.md
-  - Использование:
-    - Основные возможности: usage/features.md
-    - Работа с карточками: usage/cards.md
-    - Режимы просмотра: usage/view-modes.md
-    - Фильтры и поиск: usage/filters.md
-    - Импорт/экспорт: usage/import-export.md
-  - Советы:
-    - Эффективное обучение: tips/effective-learning.md
-    - Рекомендации по созданию карточек: tips/card-creation.md
-    - Подготовка к тестам: tips/preparation.md
-  - Справочник:
-    - Формат данных: reference/data-format.md
-    - Хранение и бэкапы: reference/storage-backup.md
-    - Синхронизация данных: reference/sync.md
-    - Частые вопросы: reference/faq.md
+  - Home: index.md
+  - Getting Started:
+    - Installation: getting-started/installation.md
+    - First Steps: getting-started/first-steps.md
+  - Usage:
+    - Features: usage/features.md
+    - Working with Cards: usage/cards.md
+    - View Modes: usage/view-modes.md
+    - Filters and Search: usage/filters.md
+    - Import/Export: usage/import-export.md
+  - Tips:
+    - Effective Learning: tips/effective-learning.md
+    - Card Creation Tips: tips/card-creation.md
+    - Preparation: tips/preparation.md
+  - Reference:
+    - Data Format: reference/data-format.md
+    - Storage and Backups: reference/storage-backup.md
+    - Synchronization: reference/sync.md
+    - FAQ: reference/faq.md
 
 theme:
   name: material
@@ -60,8 +60,8 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/zerocreator
+      link: {{PROJECT_REPO_URL}}
     - icon: fontawesome/solid/envelope
-      link: mailto:shkola.olga@gmail.com
+      link: mailto:{{PROJECT_EMAIL}}
 
-copyright: Copyright &copy; 2026 HomeoRemedyTest
+copyright: Copyright &copy; 2026 {{PROJECT_COPYRIGHT}}

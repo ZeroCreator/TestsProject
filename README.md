@@ -1,101 +1,127 @@
-# HomeoremedyTest
+# {{PROJECT_NAME}}
 
-**Приложение для тестирования знаний по гомеопатии**
+**Application for Testing and Learning**
 
-HomeoRemedyTest помогает студентам и практикующим гомеопатам эффективно готовиться к экзаменам и проверять свои знания.
-
-___
-## ✨ Возможности
-
-- ✅ **Добавление карточек** с вопросами, ответами и объяснениями
-- ✅ **Два режима просмотра**: классическая сетка и интерактивная стопка карточек
-- ✅ **Умные фильтры** по темам, сложности и версиям
-- ✅ **Поиск** по всем карточкам
-- ✅ **Импорт/экспорт** в Excel для обмена вопросами
-- ✅ **Синхронизация** с Яндекс.Диском для доступа с разных устройств
+{{PROJECT_NAME}} helps students and professionals effectively prepare for exams and test their knowledge.
 
 ___
-## 🚀 Быстрый старт
+## ✨ Features
 
-### Вариант 1: Локальная установка
+- ✅ **Add Cards** with questions, answers, and explanations
+- ✅ **Two View Modes**: classic grid and interactive card stack
+- ✅ **Smart Filters** by themes, difficulty, and versions
+- ✅ **Search** across all cards
+- ✅ **Import/Export** to Excel for sharing questions
+- ✅ **Cloud Sync** with Yandex.Disk for access from different devices
+
+___
+## 🚀 Quick Start
+
+### Option 1: Local Installation
 
 ```bash
-# Клонируйте репозиторий
-git clone https://github.com/zerocreator/HomeoRemedyTest.git
+# Clone the repository
+git clone https://github.com/yourusername/{{PROJECT_NAME_LOWER}}.git
 
-# Перейдите в папку проекта
-cd HomeoRemedyTest
+# Navigate to the project folder
+cd {{PROJECT_NAME_LOWER}}
 
-# Установите зависимости
+# Copy the environment file
+cp .env.example .env
+
+# Edit .env and configure for your project
+
+# Install dependencies
 pip install -r requirements.txt
 
-# Запустите приложение
+# Run the application
 python app.py
 ```
-Откройте браузер и перейдите по адресу: http://localhost:5001
+Open your browser and go to: http://localhost:5001
 
-### Вариант 2: Онлайн версия
+### Option 2: Online Version
 
-Посетите: https://homeoremedytest.vercel.app
+Visit: {{PROJECT_DEMO_URL}}
 
 ___
-## 📖 Документация
+## 📖 Documentation
 
-Полное руководство пользователя доступно по ссылке:
+Full user documentation is available at:
 
-🌐 Документация [HomeoRemedyTest](https://zerocreator.github.io/homeoremedytest/)
+🌐 Documentation [{{PROJECT_NAME}}]({{PROJECT_DOCS_URL}})
 
-В документации вы найдете:
+In the documentation you will find:
 
-* 📝 Подробные инструкции по использованию<br>
-* 🎯 Советы по эффективному обучению<br>
-* 🔧 Руководство по импорту/экспорту данных<br>
-* ❓ Ответы на частые вопросы<br>
+* 📝 Detailed usage instructions<br>
+* 🎯 Tips for effective learning<br>
+* 🔧 Guide for import/export data<br>
+* ❓ Answers to frequently asked questions<br>
 
-## Локальный запуск документации
+## Running Documentation Locally
 
-Вы можете запустить документацию локально для просмотра и редактирования:
+You can run the documentation locally for viewing and editing:
 
 ```bash
-# Установите mkdocs и необходимые расширения
+# Install mkdocs and required extensions
 pip install mkdocs mkdocs-material
 
-# Запустите локальный сервер документации
+# Run the local documentation server
 mkdocs serve
 
-# Откройте браузер по адресу: http://localhost:8000
+# Open your browser at: http://localhost:8000
 ```
 
-## Сборка документации
+## Building Documentation
 
-Чтобы собрать документацию для публикации:
+To build the documentation for publication:
 
 ```bash
-# Собрать HTML версию в папку site/
+# Build HTML version to site/ folder
 mkdocs build
 
-# Опубликовать на GitHub Pages
+# Deploy to GitHub Pages
 mkdocs gh-deploy
 ```
 ___
-## 🤝 Участие в проекте
+## 🤝 Contributing
 
-Если вы нашли ошибку или у вас есть предложения по улучшению:
+If you find a bug or have suggestions for improvement:
 
-1. Создайте Issue в GitHub
-2. Или напишите на почту: shkola.olga@gmail.com
-
-___
-## 📄 Лицензия
-ДАННОЕ ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ ПРЕДОСТАВЛЯЕТСЯ ИСКЛЮЧИТЕЛЬНО ДЛЯ ОЗНАКОМЛЕНИЯ. Подробнее в файле LICENSE.
+1. Create an Issue on GitHub
+2. Or write to email: {{PROJECT_EMAIL}}
 
 ___
-## 👩⚕️ Для кого это приложение?
-
-* **Студенты-гомеопаты** - для подготовки к экзаменам<br>
-* **Преподаватели** - для создания тестовых заданий<br>
-* **Практикующие врачи** - для освежения знаний<br>
-* **Все, кто изучает гомеопатию** - для самопроверки<br>
+## 📄 License
+THIS SOFTWARE IS PROVIDED FOR FAMILIARIZATION ONLY. See LICENSE file for details.
 
 ___
-*Приложение создано с ❤️ для сообщества гомеопатов*
+## 👥 For Whom This Application?
+
+* **Students** - for exam preparation<br>
+* **Teachers** - for creating test assignments<br>
+* **Professionals** - for refreshing knowledge<br>
+* **Anyone learning {{PROJECT_SUBJECT}}** - for self-assessment<br>
+
+___
+*Application created with ❤️ for the {{PROJECT_AUDIENCE}} community*
+
+___
+## ⚙️ Configuration
+
+All project-specific settings are configured in the `.env` file. Copy `.env.example` to `.env` and customize:
+
+```bash
+# Project branding
+PROJECT_NAME="YourProjectName"
+PROJECT_NAME_DISPLAY="Your Project Name"
+PROJECT_DESCRIPTION="Application for testing and learning"
+PROJECT_SUBJECT="your subject area"
+PROJECT_AUDIENCE="students and professionals"
+PROJECT_EMAIL="support @yourdomain.com"
+
+# Application settings
+SECRET_KEY="your-secret-key"
+STORAGE_MODE="hybrid"
+```
+
+See `.env.example` for all available options.
